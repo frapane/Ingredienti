@@ -229,6 +229,7 @@ const glasse = [
 ];
 
 const decorazioni = [
+"Nessuna",
 "Mandorle: mandorle, zucchero al velo, granella di zucchero",
 "Arancia: scorza di arancia candita. Prodotto artigianale",
 "Nocciole",
@@ -268,7 +269,7 @@ function genera() {
 
     testo += `
     <div class="intro">
-        Ogni panettone è diverso, <br> ognuno fatta a mano, <br> ognuno con il suo tempo. <br>
+        Ogni panettone è diverso, <br> ognuno fatto a mano, <br> ognuno con il suo tempo. <br>
     Buone Feste!<br><br>
     Il prodotto NON contiene conservanti<br>
         Il lievito naturale ne preserva la qualità per non oltre due settimane dalla data di produzione.
