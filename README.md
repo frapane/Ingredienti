@@ -188,9 +188,9 @@ button:hover {
 
 // DATABASE
 const impasti = [
-"Impasto dolce: Farina, lievito naturale, zucchero, uova, burro, miele, pasta di agrumi artigianale, vaniglia in bacche, malto, sale. Può contenere tracce di soia, senape e lupini",
-"Impasto Integrale: Farina integrale, lievito naturale, zucchero, uova, burro, miele, pasta di agrumi artigianale, vaniglia in bacche, malto, sale. Può contenere tracce di soia, senape e lupini",
-"Impasto Salato: Farina, lievito naturale, zucchero, uova, olio extra vergine di oliva, strutto, malto, sale, origano. Può contenere tracce di soia, senape e lupini"
+"Dolce: Farina, lievito naturale, zucchero, uova, burro, miele, pasta di agrumi artigianale, vaniglia in bacche, malto, sale. Può contenere tracce di soia, senape e lupini",
+"Integrale: Farina integrale, lievito naturale, zucchero, uova, burro, miele, pasta di agrumi artigianale, vaniglia in bacche, malto, sale. Può contenere tracce di soia, senape e lupini",
+"Salato: Farina, lievito naturale, zucchero, uova, olio extra vergine di oliva, strutto, malto, sale, origano. Può contenere tracce di soia, senape e lupini"
 ];
 
 const sospensioni = [
@@ -198,12 +198,13 @@ const sospensioni = [
 "Canditi di limone: scorza di limone, zucchero. Prodotto artigianale",
 "Canditi di albicocca: albicocche, zucchero. Prodotto artigianale",
 "Canditi di kumquat: mandarini cinesi, zucchero. Prodotto artigianale",
+"Canditi di pesche: pesche, zucchero. Prodotto artigianale",
 "Uvetta",
 "Cioccolato fondente",
 "Cioccolato al latte",
 "Cioccolato bianco",
 "Cioccolato al caramello",
-"Cioccolato ruby",
+//"Cioccolato ruby",
 //"Gianduia",
 "Cremino al pistacchio: cioccolato bianco, pasta pura di pistacchio, burro di cacao, olio di semi. Prodotto artigianale",
 "Marzapane: mandorle, albume, zucchero. Prodotto artigianale",
@@ -224,11 +225,10 @@ const glasse = [
 "Glassa cioccolato ruby: cioccolato ruby, olio di semi",
 "Glassa cioccolato fondente e caramello: cioccolato fondente, cioccolato al caramello, olio di semi",
 "Glassa al pistacchio: cioccolato bianco, pasta pura di pistacchio, burro di cacao, olio di semi",
-"Glassa salata: mandorle, albume, parmigiano, olio di semi, amido"
+//"Glassa salata: mandorle, albume, parmigiano, olio di semi, amido"
 ];
 
 const decorazioni = [
-"Nessuna",
 "Mandorle: mandorle, zucchero al velo, granella di zucchero",
 "Arancia: scorza di arancia candita. Prodotto artigianale",
 "Nocciole",
@@ -268,8 +268,8 @@ function genera() {
 
     testo += `
     <div class="intro">
-        Ogni colomba è diversa, <br> ognuna fatta a mano, <br> ognuna con il suo tempo. <br>
-    Buona Pasqua!<br><br>
+        Ogni panettone è diverso, <br> ognuno fatta a mano, <br> ognuno con il suo tempo. <br>
+    Buone Feste!<br><br>
     Il prodotto NON contiene conservanti<br>
         Il lievito naturale ne preserva la qualità per non oltre due settimane dalla data di produzione.
     </div>
